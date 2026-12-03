@@ -4,7 +4,7 @@
 // (regras de segurança das tabelas, veja a pasta supabase/). NUNCA coloque aqui a chave
 // "service_role"/"secret".
 window.LESBO_CONFIG = {
-  supabaseUrl: 'https://lesbonomia.supabase.co',
+  supabaseUrl: 'https://supabase.com/dashboard/project/knfrlizfxcxxyltwsdxp',
   supabaseKey: 'sb_publishable_LrtQDFPT5StkaC9vMtwVUQ_cGrnCGVQ',
   permitirCriarConta: true
 };
