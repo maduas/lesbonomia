@@ -1,0 +1,4 @@
+# Backups e qualquer JSON com dados pessoais nunca vão para o git
+*.json
+.DS_Store
+node_modules/

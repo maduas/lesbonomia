@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lesbonomia</title>
+  <meta name="description" content="Finanças pessoais: organizar o mês, quitar dívidas e montar uma reserva.">
+  <meta name="theme-color" content="#fff4ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1a1320" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Lesbonomia">
+  <link rel="manifest" href="manifest.webmanifest?v=1">
+  <link rel="icon" href="icons/icone-192.png?v=1" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=1">
+  <link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-linha">
+      <div class="marca"><img src="icons/icone-192.png?v=1" alt="">Lesbonomia</div>
+      <button class="status-sync" id="status-sync" data-acao="ir-aba" data-aba="saldo" title="Sincronização">Só neste aparelho</button>
+    </div>
+    <nav class="abas" id="abas" aria-label="Seções">
+      <button class="aba" data-aba="painel">Painel</button>
+      <button class="aba" data-aba="mes">Contas do mês</button>
+      <button class="aba" data-aba="cartoes">Cartões</button>
+      <button class="aba" data-aba="gastos">Gastos</button>
+      <button class="aba" data-aba="casa">Casa</button>
+      <button class="aba" data-aba="dividas">Dívidas</button>
+      <button class="aba" data-aba="planejar">Planejar e guardar</button>
+      <button class="aba" data-aba="saldo">Saldo e renda</button>
+    </nav>
+  </header>
+
+  <main id="conteudo" aria-live="polite">
+    <noscript><div class="cartao">O Lesbonomia precisa do JavaScript ligado.</div></noscript>
+  </main>
+
+  <div id="modais"></div>
+
+  <script src="js/config.js?v=1"></script>
+  <script src="js/app.js?v=1"></script>
+  <script src="js/importar.js?v=1"></script>
+  <script src="js/casa.js?v=1"></script>
+  <script>
+    App.iniciar();
+    // Login/sincronização (módulo ES). Aberto direto do arquivo (file://) o navegador bloqueia módulos: o app funciona só no aparelho.
+    if (location.protocol !== 'file:') {
+      const s = document.createElement('script'); s.type = 'module'; s.src = 'js/sync.js?v=1'; document.body.appendChild(s);
+    }
+  </script>
+</body>
+</html>
