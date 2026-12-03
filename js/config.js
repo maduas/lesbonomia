@@ -4,7 +4,7 @@
 // (regras de segurança das tabelas, veja a pasta supabase/). NUNCA coloque aqui a chave
 // "service_role"/"secret".
 window.LESBO_CONFIG = {
-  supabaseUrl: '',          // ex.: 'https://abcdefgh.supabase.co'
-  supabaseKey: '',          // chave publishable (sb_publishable_...) ou anon
-  permitirCriarConta: true  // depois de criar as contas, mude para false (e desligue cadastros no Supabase)
+  supabaseUrl: 'https://lesbonomia.supabase.co',
+  supabaseKey: 'sb_publishable_LrtQDFPT5StkaC9vMtwVUQ_cGrnCGVQ',
+  permitirCriarConta: true
 };
